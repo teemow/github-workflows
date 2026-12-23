@@ -74,7 +74,7 @@ jobs:
       tag: ${{ steps.decide.outputs.tag }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0        # full history so git-cliff sees every commit
           fetch-tags: true      # ensure tags are present (shallow runners drop them by default)
@@ -106,7 +106,7 @@ jobs:
       # The checkout above holds the CALLING repo, so the config has to
       # travel via the action bundle, not the workspace.
       - name: Stage canonical cliff.toml
-        uses: teemow/github-workflows/cliff-config@main
+        uses: teemow/github-workflows/cliff-config@f67d06fdd3a7d9de9a7bca8b1c753279cce6ea3c # main
 
       - name: Compute next version and render release notes
         id: cliff
