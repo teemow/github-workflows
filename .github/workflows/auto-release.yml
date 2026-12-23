@@ -106,7 +106,7 @@ jobs:
       # The checkout above holds the CALLING repo, so the config has to
       # travel via the action bundle, not the workspace.
       - name: Stage canonical cliff.toml
-        uses: teemow/github-workflows/cliff-config@f67d06fdd3a7d9de9a7bca8b1c753279cce6ea3c # main
+        uses: teemow/github-workflows/cliff-config@047f942b9302ad6b0e3d88ca2332b1553f581406 # main
 
       - name: Compute next version and render release notes
         id: cliff
